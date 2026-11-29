@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="View your E-Cart order history and track the status of each order.">
+  <title>My orders | E-Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/orders.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    <p class="announcement-bar__text">Free delivery on orders above &#8377;999 &middot; <a class="announcement-bar__link" href="faq.html#returns">7-day easy returns</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="../index.html">
+        <img class="site-header__logo-image" src="../images/logo.png" alt="E-Cart home" width="150" height="55">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="../index.html">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="products.html">Shop</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="categories.html">Categories</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-search" role="search" action="search.html" method="get">
+        <label class="visually-hidden" for="site-search-input">Search products</label>
+        <input class="site-search__input" id="site-search-input" type="search" name="q" placeholder="Search products" autocomplete="off">
+        <button class="site-search__button" type="submit" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      </form>
+
+      <div class="site-header__actions">
+        <a class="header-action" href="account.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="visually-hidden">My account</span></a>
+        <a class="header-action" href="wishlist.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="visually-hidden">Wishlist, 4 items</span><span class="header-action__count" id="header-wishlist-count" aria-hidden="true">4</span></a>
+        <a class="header-action" href="cart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="visually-hidden">Cart, 4 items</span><span class="header-action__count" id="header-cart-count" aria-hidden="true">4</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container orders-page" id="orders-page">
+      <div class="page-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../index.html">Home</a></li>
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="account.html">My account</a></li>
+          <li class="breadcrumb__item" aria-current="page">Orders</li>
+        </ol>
+      </nav>
+        <h1 class="page-header__title" id="orders-heading">My orders</h1>
+      </div>
+      <p class="prototype-note">Sample order history. Real orders appear here once checkout and a backend are connected.</p>
+
+      <section id="orders-content" aria-labelledby="orders-heading">
+        <div class="table-wrapper">
+          <table class="orders-table" id="orders-table">
+            <caption class="visually-hidden">Your orders, newest first</caption>
+            <thead class="orders-table__head">
+              <tr>
+                <th scope="col">Order</th>
+                <th scope="col">Date</th>
+                <th scope="col">Items</th>
+                <th scope="col">Status</th>
+                <th scope="col">Total</th>
+                <th scope="col"><span class="visually-hidden">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr class="orders-table__row" data-order-id="ORD-10544">
+              <th class="orders-table__cell orders-table__cell--order" scope="row" data-label="Order"><a class="orders-table__link" href="order-details.html?order=ORD-10544">ORD-10544</a></th>
+              <td class="orders-table__cell" data-label="Date"><time datetime="2026-10-12">12 October 2026</time></td>
+              <td class="orders-table__cell" data-label="Items">2 items</td>
+              <td class="orders-table__cell" data-label="Status"><span class="badge badge--warning">Processing</span></td>
+              <td class="orders-table__cell orders-table__cell--total" data-label="Total">₹6,698</td>
+              <td class="orders-table__cell orders-table__cell--action"><a class="button button--outline button--small" href="order-details.html?order=ORD-10544">View details<span class="visually-hidden"> for order ORD-10544</span></a></td>
+            </tr>
+            <tr class="orders-table__row" data-order-id="ORD-10501">
+              <th class="orders-table__cell orders-table__cell--order" scope="row" data-label="Order"><a class="orders-table__link" href="order-details.html?order=ORD-10501">ORD-10501</a></th>
+              <td class="orders-table__cell" data-label="Date"><time datetime="2026-10-03">3 October 2026</time></td>
+              <td class="orders-table__cell" data-label="Items">2 items</td>
+              <td class="orders-table__cell" data-label="Status"><span class="badge badge--info">Shipped</span></td>
+              <td class="orders-table__cell orders-table__cell--total" data-label="Total">₹3,798</td>
+              <td class="orders-table__cell orders-table__cell--action"><a class="button button--outline button--small" href="order-details.html?order=ORD-10501">View details<span class="visually-hidden"> for order ORD-10501</span></a></td>
+            </tr>
+            <tr class="orders-table__row" data-order-id="ORD-10482">
+              <th class="orders-table__cell orders-table__cell--order" scope="row" data-label="Order"><a class="orders-table__link" href="order-details.html?order=ORD-10482">ORD-10482</a></th>
+              <td class="orders-table__cell" data-label="Date"><time datetime="2026-09-21">21 September 2026</time></td>
+              <td class="orders-table__cell" data-label="Items">2 items</td>
+              <td class="orders-table__cell" data-label="Status"><span class="badge badge--success">Delivered</span></td>
+              <td class="orders-table__cell orders-table__cell--total" data-label="Total">₹5,798</td>
+              <td class="orders-table__cell orders-table__cell--action"><a class="button button--outline button--small" href="order-details.html?order=ORD-10482">View details<span class="visually-hidden"> for order ORD-10482</span></a></td>
+            </tr>
+            <tr class="orders-table__row" data-order-id="ORD-10391">
+              <th class="orders-table__cell orders-table__cell--order" scope="row" data-label="Order"><a class="orders-table__link" href="order-details.html?order=ORD-10391">ORD-10391</a></th>
+              <td class="orders-table__cell" data-label="Date"><time datetime="2026-08-02">2 August 2026</time></td>
+              <td class="orders-table__cell" data-label="Items">1 item</td>
+              <td class="orders-table__cell" data-label="Status"><span class="badge badge--success">Delivered</span></td>
+              <td class="orders-table__cell orders-table__cell--total" data-label="Total">₹2,799</td>
+              <td class="orders-table__cell orders-table__cell--action"><a class="button button--outline button--small" href="order-details.html?order=ORD-10391">View details<span class="visually-hidden"> for order ORD-10391</span></a></td>
+            </tr>
+            <tr class="orders-table__row" data-order-id="ORD-10337">
+              <th class="orders-table__cell orders-table__cell--order" scope="row" data-label="Order"><a class="orders-table__link" href="order-details.html?order=ORD-10337">ORD-10337</a></th>
+              <td class="orders-table__cell" data-label="Date"><time datetime="2026-07-14">14 July 2026</time></td>
+              <td class="orders-table__cell" data-label="Items">1 item</td>
+              <td class="orders-table__cell" data-label="Status"><span class="badge badge--error">Cancelled</span></td>
+              <td class="orders-table__cell orders-table__cell--total" data-label="Total">₹1,599</td>
+              <td class="orders-table__cell orders-table__cell--action"><a class="button button--outline button--small" href="order-details.html?order=ORD-10337">View details<span class="visually-hidden"> for order ORD-10337</span></a></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="empty-state" id="orders-empty" aria-labelledby="orders-empty-title" hidden>
+        <div class="empty-state__icon"><svg class="icon icon--large" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h2 class="empty-state__title" id="orders-empty-title">No orders yet</h2>
+        <p class="empty-state__text">When you place an order, you can follow it here from packing to delivery.</p>
+        <div class="empty-state__actions">
+          <a class="button button--primary" href="products.html">Start shopping</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="../index.html">E-Cart</a>
+        <p class="site-footer__tagline">Considered everyday essentials in electronics, fashion, bags and home. Delivered across India.</p>
+        <ul class="social-links">
+          <li><a class="social-links__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on X (Twitter) (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="products.html">All products</a></li>
+          <li><a class="site-footer__link" href="categories.html">Categories</a></li>
+          <li><a class="site-footer__link" href="search.html">Search</a></li>
+          <li><a class="site-footer__link" href="wishlist.html">Wishlist</a></li>
+          <li><a class="site-footer__link" href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Customer service</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="contact.html">Contact us</a></li>
+          <li><a class="site-footer__link" href="faq.html#shipping">Shipping &amp; delivery</a></li>
+          <li><a class="site-footer__link" href="faq.html#returns">Returns &amp; refunds</a></li>
+          <li><a class="site-footer__link" href="faq.html#payments">Payments</a></li>
+          <li><a class="site-footer__link" href="orders.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">About</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="about.html#story">Our story</a></li>
+          <li><a class="site-footer__link" href="about.html#values">Our values</a></li>
+          <li><a class="site-footer__link" href="account.html">My account</a></li>
+          <li><a class="site-footer__link" href="login.html">Log in</a></li>
+          <li><a class="site-footer__link" href="register.html">Create account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p class="site-footer__copyright">&copy; 2026 E-Cart. All rights reserved. Frontend prototype &mdash; no real orders or payments are processed.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,208 @@
+/* =========================================================
+   css/account.css  —  pages/account.html only
+   Account navigation, overview stats, profile form, recent orders,
+   saved addresses and the wishlist shortcut.
+   ========================================================= */
+
+.account-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+}
+
+.account-nav__list {
+    display: flex;
+    gap: var(--space-2);
+    overflow-x: auto;
+}
+
+.account-nav__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 var(--space-4);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.account-nav__link:hover {
+    border-color: var(--color-primary);
+}
+
+.account-nav__link[aria-current="page"] {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.account-content {
+    display: grid;
+    gap: var(--space-5);
+    min-width: 0;
+}
+
+.account-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+}
+
+.account-stats__link {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    height: 100%;
+    padding: var(--space-4);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: border-color var(--transition);
+}
+
+.account-stats__link:hover {
+    border-color: var(--color-primary);
+}
+
+.account-stats__value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.account-stats__label {
+    color: var(--color-muted);
+    font-size: var(--text-xs);
+}
+
+.profile-form__submit {
+    margin-top: var(--space-5);
+}
+
+.recent-orders__item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--space-1) var(--space-3);
+    padding-block: var(--space-3);
+    border-top: 1px solid var(--color-border);
+}
+
+.recent-orders__id {
+    font-weight: 600;
+}
+
+.recent-orders__meta {
+    color: var(--color-muted);
+    font-size: var(--text-xs);
+}
+
+.recent-orders__total {
+    grid-column: 2;
+    font-weight: 600;
+    text-align: right;
+}
+
+.address-list {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.address-card {
+    padding: var(--space-4);
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.address-card__header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-2);
+}
+
+.address-card__title {
+    font-size: var(--text-base);
+}
+
+.address-card__text {
+    font-size: var(--text-sm);
+    font-style: normal;
+    line-height: 1.7;
+}
+
+.address-card__actions {
+    display: flex;
+    gap: var(--space-4);
+    margin-top: var(--space-3);
+}
+
+.wishlist-preview__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
+    max-width: 420px;
+}
+
+.wishlist-preview__image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+}
+
+@media (min-width: 40em) {
+    .address-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .recent-orders__item {
+        grid-template-columns: minmax(0, 1fr) auto 90px;
+    }
+
+    .recent-orders__total {
+        grid-column: auto;
+    }
+}
+
+@media (min-width: 62em) {
+    .account-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+        align-items: start;
+        gap: var(--space-6);
+    }
+
+    .account-nav {
+        position: sticky;
+        top: 5.5rem;
+    }
+
+    .account-nav__list {
+        flex-direction: column;
+        gap: var(--space-1);
+        overflow: visible;
+    }
+
+    .account-nav__link {
+        min-height: 40px;
+        border-color: transparent;
+        border-radius: var(--radius-md);
+        background-color: transparent;
+    }
+
+    .account-nav__link:hover {
+        background-color: var(--color-surface);
+        border-color: var(--color-border);
+    }
+
+    .account-nav__link[aria-current="page"]:hover {
+        background-color: var(--color-primary);
+    }
+}

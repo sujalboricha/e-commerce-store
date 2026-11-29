@@ -1,0 +1,100 @@
+/* =========================================================
+   css/about.css  —  pages/about.html only
+   Editorial hero, story with image, values list and closing call to action.
+   ========================================================= */
+
+.about-hero {
+    padding-block: var(--space-5) var(--space-7);
+}
+
+.about-hero__inner {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+}
+
+.about-hero__title {
+    margin-block: var(--space-4);
+}
+
+.about-hero__text {
+    color: var(--color-muted);
+    font-size: var(--text-lg);
+}
+
+.about-hero__image,
+.about-story__image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+}
+
+.about-story__inner {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+}
+
+.about-story__content h2 {
+    margin-bottom: var(--space-4);
+}
+
+.about-story__content p+p {
+    margin-top: var(--space-3);
+}
+
+.values {
+    display: grid;
+    gap: var(--space-5);
+}
+
+.values__item {
+    padding-top: var(--space-4);
+    border-top: 2px solid var(--color-primary);
+}
+
+.values__title {
+    margin-bottom: var(--space-2);
+}
+
+.values__text {
+    color: var(--color-muted);
+}
+
+.about-cta__inner {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-5);
+    text-align: center;
+}
+
+.about-cta__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+}
+
+@media (min-width: 48em) {
+    .values {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-6) var(--space-5);
+    }
+}
+
+@media (min-width: 62em) {
+    .about-hero__inner {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-8);
+    }
+
+    .about-story__inner {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-8);
+    }
+
+    .values {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}

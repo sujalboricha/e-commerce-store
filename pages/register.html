@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create an E-Cart account to track orders, save favourites and check out faster.">
+  <title>Create account | E-Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    <p class="announcement-bar__text">Free delivery on orders above &#8377;999 &middot; <a class="announcement-bar__link" href="faq.html#returns">7-day easy returns</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="../index.html">
+        <img class="site-header__logo-image" src="../images/logo.png" alt="E-Cart home" width="150" height="55">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="../index.html">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="products.html">Shop</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="categories.html">Categories</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-search" role="search" action="search.html" method="get">
+        <label class="visually-hidden" for="site-search-input">Search products</label>
+        <input class="site-search__input" id="site-search-input" type="search" name="q" placeholder="Search products" autocomplete="off">
+        <button class="site-search__button" type="submit" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      </form>
+
+      <div class="site-header__actions">
+        <a class="header-action" href="account.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="visually-hidden">My account</span></a>
+        <a class="header-action" href="wishlist.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="visually-hidden">Wishlist, 4 items</span><span class="header-action__count" id="header-wishlist-count" aria-hidden="true">4</span></a>
+        <a class="header-action" href="cart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="visually-hidden">Cart, 4 items</span><span class="header-action__count" id="header-cart-count" aria-hidden="true">4</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container auth">
+      <section class="auth__panel" aria-labelledby="register-title">
+        <h1 class="auth__title" id="register-title">Create your account</h1>
+        <p class="auth__lead">It takes a minute and makes checkout faster.</p>
+        <p class="prototype-note">Prototype form: there is no backend yet, so no account is created.</p>
+        <form class="auth-form" id="register-form" action="account.html" method="get">
+        <div class="field">
+          <label class="field__label" for="register-name">Full name</label>
+          <input class="field__input" id="register-name" name="name" type="text" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label class="field__label" for="register-email">Email address</label>
+          <input class="field__input" id="register-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+        </div>
+        <div class="field">
+          <label class="field__label" for="register-password">Password</label>
+          <input class="field__input" id="register-password" name="password" type="password" required aria-describedby="register-password-hint" autocomplete="new-password" minlength="8">
+          <p class="field__hint" id="register-password-hint">Use at least 8 characters.</p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="register-confirm-password">Confirm password</label>
+          <input class="field__input" id="register-confirm-password" name="confirm_password" type="password" required autocomplete="new-password" minlength="8">
+        </div>
+          <label class="choice auth-form__terms"><input class="choice__input" id="register-terms" type="checkbox" name="terms" value="accepted" required> I agree to the terms of use and privacy policy.</label>
+          <button class="button button--primary button--block" id="register-submit" type="submit">Create account</button>
+        </form>
+        <p class="auth__switch">Already have an account? <a href="login.html">Log in</a></p>
+      </section>
+      <aside class="auth__aside" aria-labelledby="auth-aside-title">
+        <h2 class="auth__aside-title" id="auth-aside-title">Why create an account?</h2>
+        <ul class="auth__benefits">
+          <li class="auth__benefit"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>View and track all your orders</li>
+          <li class="auth__benefit"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Save favourites for later</li>
+          <li class="auth__benefit"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Get early access to new arrivals</li>
+          </ul>
+        <img class="auth__aside-image" src="../images/categories/home-living.svg" alt="Desk lamp and stoneware mugs" width="800" height="600" loading="lazy">
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="../index.html">E-Cart</a>
+        <p class="site-footer__tagline">Considered everyday essentials in electronics, fashion, bags and home. Delivered across India.</p>
+        <ul class="social-links">
+          <li><a class="social-links__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on X (Twitter) (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="products.html">All products</a></li>
+          <li><a class="site-footer__link" href="categories.html">Categories</a></li>
+          <li><a class="site-footer__link" href="search.html">Search</a></li>
+          <li><a class="site-footer__link" href="wishlist.html">Wishlist</a></li>
+          <li><a class="site-footer__link" href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Customer service</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="contact.html">Contact us</a></li>
+          <li><a class="site-footer__link" href="faq.html#shipping">Shipping &amp; delivery</a></li>
+          <li><a class="site-footer__link" href="faq.html#returns">Returns &amp; refunds</a></li>
+          <li><a class="site-footer__link" href="faq.html#payments">Payments</a></li>
+          <li><a class="site-footer__link" href="orders.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">About</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="about.html#story">Our story</a></li>
+          <li><a class="site-footer__link" href="about.html#values">Our values</a></li>
+          <li><a class="site-footer__link" href="account.html">My account</a></li>
+          <li><a class="site-footer__link" href="login.html">Log in</a></li>
+          <li><a class="site-footer__link" href="register.html">Create account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p class="site-footer__copyright">&copy; 2026 E-Cart. All rights reserved. Frontend prototype &mdash; no real orders or payments are processed.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review the items in your E-Cart shopping cart before checkout.">
+  <title>Shopping cart | E-Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/cart.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    <p class="announcement-bar__text">Free delivery on orders above &#8377;999 &middot; <a class="announcement-bar__link" href="faq.html#returns">7-day easy returns</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="../index.html">
+        <img class="site-header__logo-image" src="../images/logo.png" alt="E-Cart home" width="150" height="55">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="../index.html">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="products.html">Shop</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="categories.html">Categories</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-search" role="search" action="search.html" method="get">
+        <label class="visually-hidden" for="site-search-input">Search products</label>
+        <input class="site-search__input" id="site-search-input" type="search" name="q" placeholder="Search products" autocomplete="off">
+        <button class="site-search__button" type="submit" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      </form>
+
+      <div class="site-header__actions">
+        <a class="header-action" href="account.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="visually-hidden">My account</span></a>
+        <a class="header-action" href="wishlist.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="visually-hidden">Wishlist, 4 items</span><span class="header-action__count" id="header-wishlist-count" aria-hidden="true">4</span></a>
+        <a class="header-action" href="cart.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="visually-hidden">Cart, 4 items</span><span class="header-action__count" id="header-cart-count" aria-hidden="true">4</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container cart-page" id="cart-page">
+      <div class="page-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../index.html">Home</a></li>
+          <li class="breadcrumb__item" aria-current="page">Cart</li>
+        </ol>
+      </nav>
+        <h1 class="page-header__title" id="cart-heading">Shopping cart <span class="cart-page__count" id="cart-item-count">(4 items)</span></h1>
+      </div>
+      <p class="prototype-note">Static preview: quantities, removal, coupons and totals do not update until JavaScript is added.</p>
+
+      <div class="cart-layout" id="cart-content">
+        <section class="cart-items" aria-labelledby="cart-items-title">
+          <h2 class="visually-hidden" id="cart-items-title">Items in your cart</h2>
+          <ul class="cart-list" id="cart-list">
+        <li class="cart-item" data-product-id="product-001">
+          <a class="cart-item__image-link" href="product-details.html?id=product-001" tabindex="-1">
+            <img class="cart-item__image" src="../images/products/product-001.svg" alt="Graphite and green wireless over-ear headphones" width="160" height="200" loading="lazy">
+          </a>
+          <div class="cart-item__details">
+            <h3 class="cart-item__title"><a class="cart-item__title-link" href="product-details.html?id=product-001">Studio Wireless Headphones</a></h3>
+            <p class="cart-item__options">Colour: Forest green</p>
+            <p class="cart-item__unit-price">₹4,999 each</p>
+          </div>
+          <div class="cart-item__quantity">
+            <div class="quantity">
+              <button class="quantity__button" type="button" data-action="decrease-quantity" aria-label="Decrease quantity"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/></svg></button>
+              <input class="quantity__input" name="quantity" type="number" value="1" min="1" max="10" inputmode="numeric" aria-label="Quantity for Studio Wireless Headphones">
+              <button class="quantity__button" type="button" data-action="increase-quantity" aria-label="Increase quantity"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M12 5v14"/></svg></button>
+            </div>
+          </div>
+          <p class="cart-item__total">₹4,999</p>
+          <button class="text-button cart-item__remove" type="button" data-action="remove-from-cart" data-product-id="product-001" aria-label="Remove Studio Wireless Headphones from cart">Remove</button>
+        </li>
+        <li class="cart-item" data-product-id="product-006">
+          <a class="cart-item__image-link" href="product-details.html?id=product-006" tabindex="-1">
+            <img class="cart-item__image" src="../images/products/product-006.svg" alt="White leather court sneakers with a dark sole" width="160" height="200" loading="lazy">
+          </a>
+          <div class="cart-item__details">
+            <h3 class="cart-item__title"><a class="cart-item__title-link" href="product-details.html?id=product-006">Court Leather Sneakers</a></h3>
+            <p class="cart-item__options">Size: UK 9 &middot; Colour: White</p>
+            <p class="cart-item__unit-price">₹3,999 each</p>
+          </div>
+          <div class="cart-item__quantity">
+            <div class="quantity">
+              <button class="quantity__button" type="button" data-action="decrease-quantity" aria-label="Decrease quantity"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/></svg></button>
+              <input class="quantity__input" name="quantity" type="number" value="1" min="1" max="10" inputmode="numeric" aria-label="Quantity for Court Leather Sneakers">
+              <button class="quantity__button" type="button" data-action="increase-quantity" aria-label="Increase quantity"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M12 5v14"/></svg></button>
+            </div>
+          </div>
+          <p class="cart-item__total">₹3,999</p>
+          <button class="text-button cart-item__remove" type="button" data-action="remove-from-cart" data-product-id="product-006" aria-label="Remove Court Leather Sneakers from cart">Remove</button>
+        </li>
+        <li class="cart-item" data-product-id="product-011">
+          <a class="cart-item__image-link" href="product-details.html?id=product-011" tabindex="-1">
+            <img class="cart-item__image" src="../images/products/product-011.svg" alt="Two stoneware mugs with green and terracotta bands" width="160" height="200" loading="lazy">
+          </a>
+          <div class="cart-item__details">
+            <h3 class="cart-item__title"><a class="cart-item__title-link" href="product-details.html?id=product-011">Stoneware Mug Set of 4</a></h3>
+            <p class="cart-item__options">Set of 4 &middot; Colour: Stone</p>
+            <p class="cart-item__unit-price">₹1,199 each</p>
+          </div>
+          <div class="cart-item__quantity">
+            <div class="quantity">
+              <button class="quantity__button" type="button" data-action="decrease-quantity" aria-label="Decrease quantity"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/></svg></button>
+              <input class="quantity__input" name="quantity" type="number" value="2" min="1" max="10" inputmode="numeric" aria-label="Quantity for Stoneware Mug Set of 4">
+              <button class="quantity__button" type="button" data-action="increase-quantity" aria-label="Increase quantity"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M12 5v14"/></svg></button>
+            </div>
+          </div>
+          <p class="cart-item__total">₹2,398</p>
+          <button class="text-button cart-item__remove" type="button" data-action="remove-from-cart" data-product-id="product-011" aria-label="Remove Stoneware Mug Set of 4 from cart">Remove</button>
+        </li>
+          </ul>
+          <a class="arrow-link cart-items__continue" href="products.html"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Continue shopping</a>
+        </section>
+
+        <aside class="cart-summary panel" aria-labelledby="summary-title">
+          <h2 class="panel__title" id="summary-title">Order summary</h2>
+          <form class="coupon-form" id="coupon-form" action="cart.html" method="get">
+            <div class="field">
+              <label class="field__label" for="coupon-code">Coupon code</label>
+              <div class="inline-form">
+                <input class="field__input" id="coupon-code" name="coupon" type="text" autocomplete="off" placeholder="Enter code">
+                <button class="button button--outline" type="submit">Apply</button>
+              </div>
+            </div>
+          </form>
+          <dl class="order-summary__rows">
+            <div class="order-summary__row"><dt class="order-summary__label">Subtotal (4 items)</dt><dd class="order-summary__value" id="summary-subtotal">₹11,396</dd></div>
+            <div class="order-summary__row"><dt class="order-summary__label">Shipping</dt><dd class="order-summary__value order-summary__value--success" id="summary-shipping">Free</dd></div>
+            <div class="order-summary__row"><dt class="order-summary__label">Coupon discount</dt><dd class="order-summary__value" id="summary-discount">&ndash;</dd></div>
+            <div class="order-summary__row order-summary__row--total"><dt class="order-summary__label">Estimated total</dt><dd class="order-summary__value" id="summary-total">₹11,396</dd></div>
+          </dl>
+          <p class="cart-summary__savings">You are saving ₹3,100 on sale items.</p>
+          <a class="button button--primary button--block" id="checkout-link" href="checkout.html">Proceed to checkout</a>
+        </aside>
+      </div>
+
+      <section class="empty-state" id="cart-empty" aria-labelledby="cart-empty-title" hidden>
+        <div class="empty-state__icon"><svg class="icon icon--large" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></div>
+        <h2 class="empty-state__title" id="cart-empty-title">Your cart is empty</h2>
+        <p class="empty-state__text">Add something you like and it will wait for you here.</p>
+        <div class="empty-state__actions">
+          <a class="button button--primary" href="products.html">Start shopping</a>
+          <a class="button button--outline" href="categories.html">Browse categories</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="../index.html">E-Cart</a>
+        <p class="site-footer__tagline">Considered everyday essentials in electronics, fashion, bags and home. Delivered across India.</p>
+        <ul class="social-links">
+          <li><a class="social-links__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on X (Twitter) (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="products.html">All products</a></li>
+          <li><a class="site-footer__link" href="categories.html">Categories</a></li>
+          <li><a class="site-footer__link" href="search.html">Search</a></li>
+          <li><a class="site-footer__link" href="wishlist.html">Wishlist</a></li>
+          <li><a class="site-footer__link" href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Customer service</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="contact.html">Contact us</a></li>
+          <li><a class="site-footer__link" href="faq.html#shipping">Shipping &amp; delivery</a></li>
+          <li><a class="site-footer__link" href="faq.html#returns">Returns &amp; refunds</a></li>
+          <li><a class="site-footer__link" href="faq.html#payments">Payments</a></li>
+          <li><a class="site-footer__link" href="orders.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">About</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="about.html#story">Our story</a></li>
+          <li><a class="site-footer__link" href="about.html#values">Our values</a></li>
+          <li><a class="site-footer__link" href="account.html">My account</a></li>
+          <li><a class="site-footer__link" href="login.html">Log in</a></li>
+          <li><a class="site-footer__link" href="register.html">Create account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p class="site-footer__copyright">&copy; 2026 E-Cart. All rights reserved. Frontend prototype &mdash; no real orders or payments are processed.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

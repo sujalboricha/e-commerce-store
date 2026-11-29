@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Enter your contact, shipping and payment preferences to place your E-Cart order.">
+  <title>Checkout | E-Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/checkout.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    <p class="announcement-bar__text">Free delivery on orders above &#8377;999 &middot; <a class="announcement-bar__link" href="faq.html#returns">7-day easy returns</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="../index.html">
+        <img class="site-header__logo-image" src="../images/logo.png" alt="E-Cart home" width="150" height="55">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="../index.html">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="products.html">Shop</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="categories.html">Categories</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-search" role="search" action="search.html" method="get">
+        <label class="visually-hidden" for="site-search-input">Search products</label>
+        <input class="site-search__input" id="site-search-input" type="search" name="q" placeholder="Search products" autocomplete="off">
+        <button class="site-search__button" type="submit" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      </form>
+
+      <div class="site-header__actions">
+        <a class="header-action" href="account.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="visually-hidden">My account</span></a>
+        <a class="header-action" href="wishlist.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="visually-hidden">Wishlist, 4 items</span><span class="header-action__count" id="header-wishlist-count" aria-hidden="true">4</span></a>
+        <a class="header-action" href="cart.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="visually-hidden">Cart, 4 items</span><span class="header-action__count" id="header-cart-count" aria-hidden="true">4</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container checkout-page">
+      <div class="page-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../index.html">Home</a></li>
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="cart.html">Cart</a></li>
+          <li class="breadcrumb__item" aria-current="page">Checkout</li>
+        </ol>
+      </nav>
+        <h1 class="page-header__title">Checkout</h1>
+      </div>
+
+      <ol class="checkout-steps" aria-label="Checkout progress">
+        <li class="checkout-steps__item checkout-steps__item--complete"><span class="checkout-steps__number"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><span class="checkout-steps__label">Cart</span></li>
+        <li class="checkout-steps__item checkout-steps__item--current" aria-current="step"><span class="checkout-steps__number">2</span><span class="checkout-steps__label">Details &amp; payment</span></li>
+        <li class="checkout-steps__item"><span class="checkout-steps__number">3</span><span class="checkout-steps__label">Confirmation</span></li>
+      </ol>
+      <p class="prototype-note">Visual prototype only: no payment details are collected, processed or stored.</p>
+
+      <div class="checkout-layout">
+        <form class="checkout-form" id="checkout-form" action="order-details.html" method="get">
+          <fieldset class="form-section checkout-form__section">
+            <legend class="form-section__title">Contact information</legend>
+            <div class="form-grid form-grid--two">
+        <div class="field">
+          <label class="field__label" for="checkout-email">Email address</label>
+          <input class="field__input" id="checkout-email" name="email" type="email" required aria-describedby="checkout-email-hint" placeholder="you@example.com" autocomplete="email">
+          <p class="field__hint" id="checkout-email-hint">We will send your order confirmation here.</p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="checkout-phone">Mobile number</label>
+          <input class="field__input" id="checkout-phone" name="phone" type="tel" required aria-describedby="checkout-phone-hint" placeholder="9876543210" autocomplete="tel-national" inputmode="numeric" pattern="[0-9]{10}" maxlength="10">
+          <p class="field__hint" id="checkout-phone-hint">10 digits, without country code.</p>
+        </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section checkout-form__section">
+            <legend class="form-section__title">Shipping address</legend>
+            <div class="form-grid form-grid--two">
+        <div class="field">
+          <label class="field__label" for="checkout-first-name">First name</label>
+          <input class="field__input" id="checkout-first-name" name="first_name" type="text" required autocomplete="given-name">
+        </div>
+        <div class="field">
+          <label class="field__label" for="checkout-last-name">Last name</label>
+          <input class="field__input" id="checkout-last-name" name="last_name" type="text" required autocomplete="family-name">
+        </div>
+        <div class="field form-grid__full">
+          <label class="field__label" for="checkout-address-1">Address line 1</label>
+          <input class="field__input" id="checkout-address-1" name="address_line_1" type="text" required placeholder="House number and street" autocomplete="address-line1">
+        </div>
+        <div class="field form-grid__full">
+          <label class="field__label" for="checkout-address-2">Address line 2 <span class="field__optional">(optional)</span></label>
+          <input class="field__input" id="checkout-address-2" name="address_line_2" type="text" placeholder="Apartment, landmark" autocomplete="address-line2">
+        </div>
+        <div class="field">
+          <label class="field__label" for="checkout-city">City</label>
+          <input class="field__input" id="checkout-city" name="city" type="text" required autocomplete="address-level2">
+        </div>
+
+              <div class="field">
+                <label class="field__label" for="checkout-state">State</label>
+                <select class="field__input" id="checkout-state" name="state" autocomplete="address-level1" required><option value="">Select state</option><option value="Delhi">Delhi</option><option value="Gujarat">Gujarat</option><option value="Karnataka">Karnataka</option><option value="Kerala">Kerala</option><option value="Maharashtra">Maharashtra</option><option value="Rajasthan">Rajasthan</option><option value="Tamil Nadu">Tamil Nadu</option><option value="Telangana">Telangana</option><option value="Uttar Pradesh">Uttar Pradesh</option><option value="West Bengal">West Bengal</option></select>
+              </div>
+        <div class="field">
+          <label class="field__label" for="checkout-pin-code">PIN code</label>
+          <input class="field__input" id="checkout-pin-code" name="pin_code" type="text" required aria-describedby="checkout-pin-code-hint" autocomplete="postal-code" inputmode="numeric" pattern="[1-9][0-9]{5}" maxlength="6">
+          <p class="field__hint" id="checkout-pin-code-hint">6 digits.</p>
+        </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section checkout-form__section">
+            <legend class="form-section__title">Delivery method</legend>
+            <div class="choice-list">
+          <label class="choice-card">
+            <input class="choice-card__input" type="radio" name="delivery_method" value="standard" checked required>
+            <span class="choice-card__body"><span class="choice-card__title">Standard delivery</span><span class="choice-card__text">Arrives in 4&ndash;6 business days</span></span>
+            <span class="choice-card__price">Free</span>
+          </label>
+          <label class="choice-card">
+            <input class="choice-card__input" type="radio" name="delivery_method" value="express" required>
+            <span class="choice-card__body"><span class="choice-card__title">Express delivery</span><span class="choice-card__text">Arrives in 1&ndash;2 business days</span></span>
+            <span class="choice-card__price">₹149</span>
+          </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section checkout-form__section">
+            <legend class="form-section__title">Payment method</legend>
+            <div class="choice-list">
+          <label class="choice-card">
+            <input class="choice-card__input" type="radio" name="payment_method" value="upi" checked required>
+            <span class="choice-card__body"><span class="choice-card__title">UPI</span><span class="choice-card__text">Pay with any UPI app</span></span>
+            
+          </label>
+          <label class="choice-card">
+            <input class="choice-card__input" type="radio" name="payment_method" value="card" required>
+            <span class="choice-card__body"><span class="choice-card__title">Credit or debit card</span><span class="choice-card__text">Visa, Mastercard and RuPay</span></span>
+            
+          </label>
+          <label class="choice-card">
+            <input class="choice-card__input" type="radio" name="payment_method" value="netbanking" required>
+            <span class="choice-card__body"><span class="choice-card__title">Net banking</span><span class="choice-card__text">All major Indian banks</span></span>
+            
+          </label>
+          <label class="choice-card">
+            <input class="choice-card__input" type="radio" name="payment_method" value="cod" required>
+            <span class="choice-card__body"><span class="choice-card__title">Cash on delivery</span><span class="choice-card__text">Pay when your order arrives</span></span>
+            
+          </label>
+            </div>
+            <p class="checkout-form__note"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>In the live store, payment details are entered on a secure payment page. This prototype never asks for them.</p>
+          </fieldset>
+        </form>
+
+        <aside class="checkout-summary panel" aria-labelledby="checkout-summary-title">
+          <h2 class="panel__title" id="checkout-summary-title">Order summary</h2>
+          <ul class="checkout-summary__list">
+          <li class="checkout-summary__item" data-product-id="product-001">
+            <img class="checkout-summary__image" src="../images/products/product-001.svg" alt="Graphite and green wireless over-ear headphones" width="160" height="200" loading="lazy">
+            <div>
+              <p class="checkout-summary__name">Studio Wireless Headphones</p>
+              <p class="checkout-summary__meta">Colour: Forest green &middot; Qty 1</p>
+            </div>
+            <p class="checkout-summary__price">₹4,999</p>
+          </li>
+          <li class="checkout-summary__item" data-product-id="product-006">
+            <img class="checkout-summary__image" src="../images/products/product-006.svg" alt="White leather court sneakers with a dark sole" width="160" height="200" loading="lazy">
+            <div>
+              <p class="checkout-summary__name">Court Leather Sneakers</p>
+              <p class="checkout-summary__meta">Size: UK 9 &middot; Colour: White &middot; Qty 1</p>
+            </div>
+            <p class="checkout-summary__price">₹3,999</p>
+          </li>
+          <li class="checkout-summary__item" data-product-id="product-011">
+            <img class="checkout-summary__image" src="../images/products/product-011.svg" alt="Two stoneware mugs with green and terracotta bands" width="160" height="200" loading="lazy">
+            <div>
+              <p class="checkout-summary__name">Stoneware Mug Set of 4</p>
+              <p class="checkout-summary__meta">Set of 4 &middot; Colour: Stone &middot; Qty 2</p>
+            </div>
+            <p class="checkout-summary__price">₹2,398</p>
+          </li>
+          </ul>
+          <form class="coupon-form" id="checkout-coupon-form" action="checkout.html" method="get">
+            <div class="field">
+              <label class="field__label" for="checkout-coupon">Coupon code</label>
+              <div class="inline-form">
+                <input class="field__input" id="checkout-coupon" name="coupon" type="text" autocomplete="off" placeholder="Enter code">
+                <button class="button button--outline" type="submit">Apply</button>
+              </div>
+            </div>
+          </form>
+          <dl class="order-summary__rows">
+            <div class="order-summary__row"><dt class="order-summary__label">Subtotal (4 items)</dt><dd class="order-summary__value" id="checkout-subtotal">₹11,396</dd></div>
+            <div class="order-summary__row"><dt class="order-summary__label">Delivery</dt><dd class="order-summary__value order-summary__value--success" id="checkout-shipping">Free</dd></div>
+            <div class="order-summary__row"><dt class="order-summary__label">Coupon discount</dt><dd class="order-summary__value" id="checkout-discount">&ndash;</dd></div>
+            <div class="order-summary__row order-summary__row--total"><dt class="order-summary__label">Total</dt><dd class="order-summary__value" id="checkout-total">₹11,396</dd></div>
+          </dl>
+          <button class="button button--primary button--block" id="place-order-button" type="submit" form="checkout-form">Place order</button>
+          <a class="arrow-link checkout-summary__back" href="cart.html"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Back to cart</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="../index.html">E-Cart</a>
+        <p class="site-footer__tagline">Considered everyday essentials in electronics, fashion, bags and home. Delivered across India.</p>
+        <ul class="social-links">
+          <li><a class="social-links__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on X (Twitter) (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="products.html">All products</a></li>
+          <li><a class="site-footer__link" href="categories.html">Categories</a></li>
+          <li><a class="site-footer__link" href="search.html">Search</a></li>
+          <li><a class="site-footer__link" href="wishlist.html">Wishlist</a></li>
+          <li><a class="site-footer__link" href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Customer service</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="contact.html">Contact us</a></li>
+          <li><a class="site-footer__link" href="faq.html#shipping">Shipping &amp; delivery</a></li>
+          <li><a class="site-footer__link" href="faq.html#returns">Returns &amp; refunds</a></li>
+          <li><a class="site-footer__link" href="faq.html#payments">Payments</a></li>
+          <li><a class="site-footer__link" href="orders.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">About</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="about.html#story">Our story</a></li>
+          <li><a class="site-footer__link" href="about.html#values">Our values</a></li>
+          <li><a class="site-footer__link" href="account.html">My account</a></li>
+          <li><a class="site-footer__link" href="login.html">Log in</a></li>
+          <li><a class="site-footer__link" href="register.html">Create account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p class="site-footer__copyright">&copy; 2026 E-Cart. All rights reserved. Frontend prototype &mdash; no real orders or payments are processed.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

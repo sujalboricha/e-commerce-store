@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="E-Cart: considered electronics, fashion, bags and home essentials with free delivery above Rs. 999.">
+  <title>Everyday essentials | E-Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    <p class="announcement-bar__text">Free delivery on orders above &#8377;999 &middot; <a class="announcement-bar__link" href="pages/faq.html#returns">7-day easy returns</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img class="site-header__logo-image" src="images/logo.png" alt="E-Cart home" width="150" height="55">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="pages/products.html">Shop</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="pages/categories.html">Categories</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="pages/about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-search" role="search" action="pages/search.html" method="get">
+        <label class="visually-hidden" for="site-search-input">Search products</label>
+        <input class="site-search__input" id="site-search-input" type="search" name="q" placeholder="Search products" autocomplete="off">
+        <button class="site-search__button" type="submit" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      </form>
+
+      <div class="site-header__actions">
+        <a class="header-action" href="pages/account.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="visually-hidden">My account</span></a>
+        <a class="header-action" href="pages/wishlist.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="visually-hidden">Wishlist, 4 items</span><span class="header-action__count" id="header-wishlist-count" aria-hidden="true"></span></a>
+        <a class="header-action" href="pages/cart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="visually-hidden">Cart, 4 items</span><span class="header-action__count" id="header-cart-count" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__label">New season edit</p>
+          <h1 class="hero__title" id="hero-title">Everyday essentials, chosen with care</h1>
+          <p class="hero__text">Well-made electronics, clothing, bags and home pieces at honest prices. Free delivery above &#8377;999 and 7-day returns on everything.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="pages/products.html">Shop all products</a>
+            <a class="button button--outline" href="pages/categories.html">Browse categories</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img class="hero__image" src="images/products/headphones.png" alt="Studio wireless headphones" width="600" height="600">
+          <a class="hero__product-link" href="pages/product-details.html?id=product-001">
+            <span class="hero__product-name">Studio Wireless Headphones</span>
+            <span class="hero__product-price">₹4,999</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Why shop with E-Cart">
+      <div class="container">
+        <ul class="benefits__list">
+        <li class="benefits__item">
+          <svg class="icon benefits__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+          <div>
+            <p class="benefits__title">Free shipping</p>
+            <p class="benefits__text">On every order above &#8377;999</p>
+          </div>
+        </li>
+        <li class="benefits__item">
+          <svg class="icon benefits__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+          <div>
+            <p class="benefits__title">Secure payments</p>
+            <p class="benefits__text">UPI, cards and net banking</p>
+          </div>
+        </li>
+        <li class="benefits__item">
+          <svg class="icon benefits__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
+          <div>
+            <p class="benefits__title">24/7 support</p>
+            <p class="benefits__text">Chat and email, any time</p>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+      <div class="section-heading">
+        <div>
+          <h2 class="section-heading__title" id="featured-title">Featured products</h2>
+        <p class="section-heading__text">Our most-loved pieces this season.</p>
+        </div>
+      <a class="arrow-link" href="pages/products.html">View all products<svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="product-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="categories-title">
+      <div class="container">
+      <div class="section-heading">
+        <div>
+          <h2 class="section-heading__title" id="categories-title">Shop by category</h2>
+        </div>
+      <a class="arrow-link" href="pages/categories.html">All categories<svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+        <ul class="category-tiles">
+        <li class="category-tiles__item category-tiles__item--large">
+          <a class="category-tile" href="pages/products.html?category=electronics">
+            <img class="category-tile__image" src="images/categories/electronics.svg" alt="Electronics products" width="800" height="600" loading="lazy">
+            <span class="category-tile__label"><span class="category-tile__name">Electronics</span><span class="category-tile__count">3 products</span></span>
+          </a>
+        </li>
+        <li class="category-tiles__item">
+          <a class="category-tile" href="pages/products.html?category=fashion">
+            <img class="category-tile__image" src="images/categories/fashion.svg" alt="Fashion products" width="800" height="600" loading="lazy">
+            <span class="category-tile__label"><span class="category-tile__name">Fashion</span><span class="category-tile__count">2 products</span></span>
+          </a>
+        </li>
+        <li class="category-tiles__item">
+          <a class="category-tile" href="pages/products.html?category=shoes">
+            <img class="category-tile__image" src="images/categories/shoes.svg" alt="Shoes products" width="800" height="600" loading="lazy">
+            <span class="category-tile__label"><span class="category-tile__name">Shoes</span><span class="category-tile__count">2 products</span></span>
+          </a>
+        </li>
+        <li class="category-tiles__item">
+          <a class="category-tile" href="pages/products.html?category=bags">
+            <img class="category-tile__image" src="images/categories/bags.svg" alt="Bags products" width="800" height="600" loading="lazy">
+            <span class="category-tile__label"><span class="category-tile__name">Bags</span><span class="category-tile__count">2 products</span></span>
+          </a>
+        </li>
+        <li class="category-tiles__item">
+          <a class="category-tile" href="pages/products.html?category=home-living">
+            <img class="category-tile__image" src="images/categories/home-living.svg" alt="Home & Living products" width="800" height="600" loading="lazy">
+            <span class="category-tile__label"><span class="category-tile__name">Home & Living</span><span class="category-tile__count">2 products</span></span>
+          </a>
+        </li>
+        <li class="category-tiles__item">
+          <a class="category-tile" href="pages/products.html?category=accessories">
+            <img class="category-tile__image" src="images/categories/accessories.svg" alt="Accessories products" width="800" height="600" loading="lazy">
+            <span class="category-tile__label"><span class="category-tile__name">Accessories</span><span class="category-tile__count">1 product</span></span>
+          </a>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="promo-banner" aria-labelledby="promo-title">
+      <div class="container promo-banner__inner">
+        <div class="promo-banner__content">
+          <p class="promo-banner__label">The workspace edit</p>
+          <h2 class="promo-banner__title" id="promo-title">Up to 23% off audio and desk essentials</h2>
+          <p class="promo-banner__text">Headphones, speakers and lighting for a quieter, better-lit desk. Offer ends 31 October 2026.</p>
+          <a class="button button--light" href="pages/products.html?category=electronics">Shop electronics</a>
+        </div>
+        <img class="promo-banner__image" src="images/banners/promo-workspace.svg" alt="Desk lamp, headphones and Bluetooth speaker arranged together" width="1200" height="800" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="bestsellers-title">
+      <div class="container">
+      <div class="section-heading">
+        <div>
+          <h2 class="section-heading__title" id="bestsellers-title">Best sellers</h2>
+        <p class="section-heading__text">What customers keep coming back for.</p>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section--tight" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter">
+          <div>
+            <h2 class="newsletter__title" id="newsletter-title">Get new arrivals first</h2>
+            <p class="newsletter__text">One short email a fortnight with new products and offers. Unsubscribe whenever you like.</p>
+          </div>
+          <form class="newsletter__form" id="newsletter-form" action="index.html#newsletter" method="get">
+            <div class="inline-form">
+              <div class="field">
+                <label class="field__label" for="newsletter-email">Email address</label>
+                <input class="field__input" id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
+              <button class="button button--primary" type="submit">Subscribe</button>
+            </div>
+            <p class="newsletter__fineprint">Prototype form: no email is stored or sent.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="index.html">E-Cart</a>
+        <p class="site-footer__tagline">Considered everyday essentials in electronics, fashion, bags and home. Delivered across India.</p>
+        <ul class="social-links">
+          <li><a class="social-links__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on X (Twitter) (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="pages/products.html">All products</a></li>
+          <li><a class="site-footer__link" href="pages/categories.html">Categories</a></li>
+          <li><a class="site-footer__link" href="pages/search.html">Search</a></li>
+          <li><a class="site-footer__link" href="pages/wishlist.html">Wishlist</a></li>
+          <li><a class="site-footer__link" href="pages/cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Customer service</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="pages/contact.html">Contact us</a></li>
+          <li><a class="site-footer__link" href="pages/faq.html#shipping">Shipping &amp; delivery</a></li>
+          <li><a class="site-footer__link" href="pages/faq.html#returns">Returns &amp; refunds</a></li>
+          <li><a class="site-footer__link" href="pages/faq.html#payments">Payments</a></li>
+          <li><a class="site-footer__link" href="pages/orders.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">About</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="pages/about.html#story">Our story</a></li>
+          <li><a class="site-footer__link" href="pages/about.html#values">Our values</a></li>
+          <li><a class="site-footer__link" href="pages/account.html">My account</a></li>
+          <li><a class="site-footer__link" href="pages/login.html">Log in</a></li>
+          <li><a class="site-footer__link" href="pages/register.html">Create account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p class="site-footer__copyright">&copy; 2026 E-Cart. All rights reserved. Frontend prototype &mdash; no real orders or payments are processed.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+<script type="module" src="js/utils.js"></script>
+<script type="module" src="js/data/products.js"></script>
+<script type="module" src="js/product-render.js"></script>
+</html>

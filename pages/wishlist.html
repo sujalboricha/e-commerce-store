@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Products you have saved to your E-Cart wishlist.">
+  <title>Wishlist | E-Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/wishlist.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    <p class="announcement-bar__text">Free delivery on orders above &#8377;999 &middot; <a class="announcement-bar__link" href="faq.html#returns">7-day easy returns</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="../index.html">
+        <img class="site-header__logo-image" src="../images/logo.png" alt="E-Cart home" width="150" height="55">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="../index.html">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="products.html">Shop</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="categories.html">Categories</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-search" role="search" action="search.html" method="get">
+        <label class="visually-hidden" for="site-search-input">Search products</label>
+        <input class="site-search__input" id="site-search-input" type="search" name="q" placeholder="Search products" autocomplete="off">
+        <button class="site-search__button" type="submit" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      </form>
+
+      <div class="site-header__actions">
+        <a class="header-action" href="account.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="visually-hidden">My account</span></a>
+        <a class="header-action" href="wishlist.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="visually-hidden">Wishlist, 4 items</span><span class="header-action__count" id="header-wishlist-count" aria-hidden="true">4</span></a>
+        <a class="header-action" href="cart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="visually-hidden">Cart, 4 items</span><span class="header-action__count" id="header-cart-count" aria-hidden="true">4</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container wishlist-page" id="wishlist-page">
+      <div class="page-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../index.html">Home</a></li>
+          <li class="breadcrumb__item" aria-current="page">Wishlist</li>
+        </ol>
+      </nav>
+        <h1 class="page-header__title" id="wishlist-heading">My wishlist <span class="wishlist-page__count" id="wishlist-item-count">(4 items)</span></h1>
+      </div>
+      <p class="prototype-note">Static preview: saving and removing items works once JavaScript and storage are added.</p>
+
+      <section id="wishlist-content" aria-labelledby="wishlist-items-title">
+        <h2 class="visually-hidden" id="wishlist-items-title">Saved items</h2>
+        <ul class="wishlist-list" id="wishlist-list">
+        <li class="wishlist-item" data-product-id="product-002">
+          <a class="wishlist-item__image-link" href="product-details.html?id=product-002" tabindex="-1">
+            <img class="wishlist-item__image" src="../images/products/product-002.svg" alt="Smartwatch with a round terracotta dial and black strap" width="160" height="200" loading="lazy">
+          </a>
+          <div class="wishlist-item__details">
+            <p class="wishlist-item__category">Electronics</p>
+            <h3 class="wishlist-item__title"><a class="wishlist-item__title-link" href="product-details.html?id=product-002">Aero Smartwatch 2</a></h3>
+            <p class="rating"><svg class="icon rating__star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="rating__value">4.4</span><span class="rating__count">(186 reviews)</span></p>
+            <p class="wishlist-item__price">₹7,999</p>
+            <p class="wishlist-item__stock"><span class="badge badge--success">In stock</span></p>
+          </div>
+          <div class="wishlist-item__actions">
+            <button class="button button--primary button--small" type="button" data-action="add-to-cart" data-product-id="product-002">Add to cart</button>
+            <button class="text-button" type="button" data-action="remove-from-wishlist" data-product-id="product-002" aria-label="Remove Aero Smartwatch 2 from wishlist">Remove</button>
+          </div>
+        </li>
+        <li class="wishlist-item" data-product-id="product-005">
+          <a class="wishlist-item__image-link" href="product-details.html?id=product-005" tabindex="-1">
+            <img class="wishlist-item__image" src="../images/products/product-005.svg" alt="Olive waxed cotton field jacket with chest pockets" width="160" height="200" loading="lazy">
+          </a>
+          <div class="wishlist-item__details">
+            <p class="wishlist-item__category">Fashion</p>
+            <h3 class="wishlist-item__title"><a class="wishlist-item__title-link" href="product-details.html?id=product-005">Waxed Field Jacket</a></h3>
+            <p class="rating"><svg class="icon rating__star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="rating__value">4.7</span><span class="rating__count">(94 reviews)</span></p>
+            <p class="wishlist-item__price">₹5,499</p>
+            <p class="wishlist-item__stock"><span class="badge badge--warning">Only a few left</span></p>
+          </div>
+          <div class="wishlist-item__actions">
+            <button class="button button--primary button--small" type="button" data-action="add-to-cart" data-product-id="product-005">Add to cart</button>
+            <button class="text-button" type="button" data-action="remove-from-wishlist" data-product-id="product-005" aria-label="Remove Waxed Field Jacket from wishlist">Remove</button>
+          </div>
+        </li>
+        <li class="wishlist-item" data-product-id="product-007">
+          <a class="wishlist-item__image-link" href="product-details.html?id=product-007" tabindex="-1">
+            <img class="wishlist-item__image" src="../images/products/product-007.svg" alt="Brown leather Chelsea boots with elastic side panel" width="160" height="200" loading="lazy">
+          </a>
+          <div class="wishlist-item__details">
+            <p class="wishlist-item__category">Shoes</p>
+            <h3 class="wishlist-item__title"><a class="wishlist-item__title-link" href="product-details.html?id=product-007">Trail Chelsea Boots</a></h3>
+            <p class="rating"><svg class="icon rating__star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="rating__value">4.6</span><span class="rating__count">(141 reviews)</span></p>
+            <p class="wishlist-item__price">₹6,499</p>
+            <p class="wishlist-item__stock"><span class="badge badge--warning">Only a few left</span></p>
+          </div>
+          <div class="wishlist-item__actions">
+            <button class="button button--primary button--small" type="button" data-action="add-to-cart" data-product-id="product-007">Add to cart</button>
+            <button class="text-button" type="button" data-action="remove-from-wishlist" data-product-id="product-007" aria-label="Remove Trail Chelsea Boots from wishlist">Remove</button>
+          </div>
+        </li>
+        <li class="wishlist-item" data-product-id="product-012">
+          <a class="wishlist-item__image-link" href="product-details.html?id=product-012" tabindex="-1">
+            <img class="wishlist-item__image" src="../images/products/product-012.svg" alt="Round black acetate sunglasses with green lenses" width="160" height="200" loading="lazy">
+          </a>
+          <div class="wishlist-item__details">
+            <p class="wishlist-item__category">Accessories</p>
+            <h3 class="wishlist-item__title"><a class="wishlist-item__title-link" href="product-details.html?id=product-012">Acetate Round Sunglasses</a></h3>
+            <p class="rating"><svg class="icon rating__star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span class="rating__value">4.1</span><span class="rating__count">(88 reviews)</span></p>
+            <p class="wishlist-item__price">₹1,599</p>
+            <p class="wishlist-item__stock"><span class="badge badge--error">Out of stock</span></p>
+          </div>
+          <div class="wishlist-item__actions">
+            <button class="button button--primary button--small" type="button" data-action="add-to-cart" data-product-id="product-012" disabled>Add to cart</button>
+            <button class="text-button" type="button" data-action="remove-from-wishlist" data-product-id="product-012" aria-label="Remove Acetate Round Sunglasses from wishlist">Remove</button>
+          </div>
+        </li>
+        </ul>
+        <a class="arrow-link wishlist-page__continue" href="products.html"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Continue shopping</a>
+      </section>
+
+      <section class="empty-state" id="wishlist-empty" aria-labelledby="wishlist-empty-title" hidden>
+        <div class="empty-state__icon"><svg class="icon icon--large" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+        <h2 class="empty-state__title" id="wishlist-empty-title">Your wishlist is empty</h2>
+        <p class="empty-state__text">Tap the heart on any product to save it here for later.</p>
+        <div class="empty-state__actions">
+          <a class="button button--primary" href="products.html">Browse products</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="../index.html">E-Cart</a>
+        <p class="site-footer__tagline">Considered everyday essentials in electronics, fashion, bags and home. Delivered across India.</p>
+        <ul class="social-links">
+          <li><a class="social-links__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on X (Twitter) (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="products.html">All products</a></li>
+          <li><a class="site-footer__link" href="categories.html">Categories</a></li>
+          <li><a class="site-footer__link" href="search.html">Search</a></li>
+          <li><a class="site-footer__link" href="wishlist.html">Wishlist</a></li>
+          <li><a class="site-footer__link" href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Customer service</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="contact.html">Contact us</a></li>
+          <li><a class="site-footer__link" href="faq.html#shipping">Shipping &amp; delivery</a></li>
+          <li><a class="site-footer__link" href="faq.html#returns">Returns &amp; refunds</a></li>
+          <li><a class="site-footer__link" href="faq.html#payments">Payments</a></li>
+          <li><a class="site-footer__link" href="orders.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">About</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="about.html#story">Our story</a></li>
+          <li><a class="site-footer__link" href="about.html#values">Our values</a></li>
+          <li><a class="site-footer__link" href="account.html">My account</a></li>
+          <li><a class="site-footer__link" href="login.html">Log in</a></li>
+          <li><a class="site-footer__link" href="register.html">Create account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p class="site-footer__copyright">&copy; 2026 E-Cart. All rights reserved. Frontend prototype &mdash; no real orders or payments are processed.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manage your E-Cart profile, saved addresses, recent orders and wishlist.">
+  <title>My account | E-Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/account.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    <p class="announcement-bar__text">Free delivery on orders above &#8377;999 &middot; <a class="announcement-bar__link" href="faq.html#returns">7-day easy returns</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="../index.html">
+        <img class="site-header__logo-image" src="../images/logo.png" alt="E-Cart home" width="150" height="55">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="../index.html">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="products.html">Shop</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="categories.html">Categories</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-search" role="search" action="search.html" method="get">
+        <label class="visually-hidden" for="site-search-input">Search products</label>
+        <input class="site-search__input" id="site-search-input" type="search" name="q" placeholder="Search products" autocomplete="off">
+        <button class="site-search__button" type="submit" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      </form>
+
+      <div class="site-header__actions">
+        <a class="header-action" href="account.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="visually-hidden">My account</span></a>
+        <a class="header-action" href="wishlist.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="visually-hidden">Wishlist, 4 items</span><span class="header-action__count" id="header-wishlist-count" aria-hidden="true">4</span></a>
+        <a class="header-action" href="cart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="visually-hidden">Cart, 4 items</span><span class="header-action__count" id="header-cart-count" aria-hidden="true">4</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container account-page">
+      <div class="page-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../index.html">Home</a></li>
+          <li class="breadcrumb__item" aria-current="page">My account</li>
+        </ol>
+      </nav>
+        <h1 class="page-header__title">My account</h1>
+      </div>
+
+      <div class="account-layout">
+        <nav class="account-nav" aria-label="Account">
+          <ul class="account-nav__list">
+            <li><a class="account-nav__link" href="#overview" aria-current="page">Overview</a></li>
+            <li><a class="account-nav__link" href="#profile">Profile</a></li>
+            <li><a class="account-nav__link" href="orders.html">Orders</a></li>
+            <li><a class="account-nav__link" href="#addresses">Addresses</a></li>
+            <li><a class="account-nav__link" href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </nav>
+
+        <div class="account-content">
+          <section class="account-section" id="overview" aria-labelledby="overview-title">
+            <h2 id="overview-title">Welcome back, Aarav</h2>
+            <ul class="account-stats">
+              <li class="account-stats__item"><a class="account-stats__link" href="orders.html"><span class="account-stats__value">5</span><span class="account-stats__label">Orders placed</span></a></li>
+              <li class="account-stats__item"><a class="account-stats__link" href="wishlist.html"><span class="account-stats__value">4</span><span class="account-stats__label">Wishlist items</span></a></li>
+              <li class="account-stats__item"><a class="account-stats__link" href="#addresses"><span class="account-stats__value">2</span><span class="account-stats__label">Saved addresses</span></a></li>
+            </ul>
+          </section>
+
+          <section class="account-section panel" id="profile" aria-labelledby="profile-title">
+            <div class="panel__header"><h2 class="panel__title" id="profile-title">Profile information</h2></div>
+            <p class="prototype-note">Prototype form: changes are not saved.</p>
+            <form class="profile-form" id="profile-form" action="account.html#profile" method="get">
+              <div class="form-grid form-grid--two">
+                <div class="field">
+                  <label class="field__label" for="profile-name">Full name</label>
+                  <input class="field__input" id="profile-name" name="name" type="text" value="Aarav Mehta" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="profile-email">Email address</label>
+                  <input class="field__input" id="profile-email" name="email" type="email" value="aarav.mehta@example.com" autocomplete="email" required>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="profile-phone">Mobile number</label>
+                  <input class="field__input" id="profile-phone" name="phone" type="tel" value="9876543210" autocomplete="tel-national" pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+              </div>
+              <button class="button button--primary profile-form__submit" type="submit">Save changes</button>
+            </form>
+          </section>
+
+          <section class="account-section panel" id="recent-orders" aria-labelledby="recent-orders-title">
+            <div class="panel__header">
+              <h2 class="panel__title" id="recent-orders-title">Recent orders</h2>
+              <a class="arrow-link" href="orders.html">View all orders<svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+            <ul class="recent-orders">
+          <li class="recent-orders__item">
+            <div>
+              <p class="recent-orders__id"><a class="recent-orders__link" href="order-details.html?order=ORD-10544">ORD-10544</a></p>
+              <p class="recent-orders__meta"><time datetime="2026-10-12">12 October 2026</time> &middot; 2 items</p>
+            </div>
+            <span class="badge badge--warning">Processing</span>
+            <p class="recent-orders__total">₹6,698</p>
+          </li>
+          <li class="recent-orders__item">
+            <div>
+              <p class="recent-orders__id"><a class="recent-orders__link" href="order-details.html?order=ORD-10501">ORD-10501</a></p>
+              <p class="recent-orders__meta"><time datetime="2026-10-03">3 October 2026</time> &middot; 2 items</p>
+            </div>
+            <span class="badge badge--info">Shipped</span>
+            <p class="recent-orders__total">₹3,798</p>
+          </li>
+          <li class="recent-orders__item">
+            <div>
+              <p class="recent-orders__id"><a class="recent-orders__link" href="order-details.html?order=ORD-10482">ORD-10482</a></p>
+              <p class="recent-orders__meta"><time datetime="2026-09-21">21 September 2026</time> &middot; 2 items</p>
+            </div>
+            <span class="badge badge--success">Delivered</span>
+            <p class="recent-orders__total">₹5,798</p>
+          </li>
+            </ul>
+          </section>
+
+          <section class="account-section panel" id="addresses" aria-labelledby="addresses-title">
+            <div class="panel__header">
+              <h2 class="panel__title" id="addresses-title">Saved addresses</h2>
+              <button class="button button--outline button--small" type="button" data-action="add-address">Add new address</button>
+            </div>
+            <div class="address-list">
+          <article class="address-card" data-address-id="1">
+            <div class="address-card__header"><h3 class="address-card__title">Home</h3><span class="badge badge--info">Default</span></div>
+            <address class="address-card__text">Aarav Mehta<br>12 Lakeview Residency, Satellite Road<br>Ahmedabad, Gujarat 380015<br>+91 98765 43210</address>
+            <div class="address-card__actions">
+              <button class="text-button" type="button" data-action="edit-address" data-address-id="1">Edit</button>
+              <button class="text-button" type="button" data-action="remove-address" data-address-id="1">Remove</button>
+            </div>
+          </article>
+          <article class="address-card" data-address-id="2">
+            <div class="address-card__header"><h3 class="address-card__title">Office</h3></div>
+            <address class="address-card__text">Aarav Mehta<br>Floor 4, Orbit Business Park, S.G. Highway<br>Ahmedabad, Gujarat 380054<br>+91 98765 43210</address>
+            <div class="address-card__actions">
+              <button class="text-button" type="button" data-action="edit-address" data-address-id="2">Edit</button>
+              <button class="text-button" type="button" data-action="remove-address" data-address-id="2">Remove</button>
+            </div>
+          </article>
+            </div>
+          </section>
+
+          <section class="account-section panel wishlist-preview" id="wishlist-shortcut" aria-labelledby="wishlist-shortcut-title">
+            <div class="panel__header">
+              <h2 class="panel__title" id="wishlist-shortcut-title">Your wishlist</h2>
+              <a class="arrow-link" href="wishlist.html">View wishlist (4)<svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+            <ul class="wishlist-preview__list"><li><img class="wishlist-preview__image" src="../images/products/product-002.svg" alt="Smartwatch with a round terracotta dial and black strap" width="160" height="200" loading="lazy"></li><li><img class="wishlist-preview__image" src="../images/products/product-005.svg" alt="Olive waxed cotton field jacket with chest pockets" width="160" height="200" loading="lazy"></li><li><img class="wishlist-preview__image" src="../images/products/product-007.svg" alt="Brown leather Chelsea boots with elastic side panel" width="160" height="200" loading="lazy"></li></ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="../index.html">E-Cart</a>
+        <p class="site-footer__tagline">Considered everyday essentials in electronics, fashion, bags and home. Delivered across India.</p>
+        <ul class="social-links">
+          <li><a class="social-links__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on X (Twitter) (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="products.html">All products</a></li>
+          <li><a class="site-footer__link" href="categories.html">Categories</a></li>
+          <li><a class="site-footer__link" href="search.html">Search</a></li>
+          <li><a class="site-footer__link" href="wishlist.html">Wishlist</a></li>
+          <li><a class="site-footer__link" href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Customer service</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="contact.html">Contact us</a></li>
+          <li><a class="site-footer__link" href="faq.html#shipping">Shipping &amp; delivery</a></li>
+          <li><a class="site-footer__link" href="faq.html#returns">Returns &amp; refunds</a></li>
+          <li><a class="site-footer__link" href="faq.html#payments">Payments</a></li>
+          <li><a class="site-footer__link" href="orders.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">About</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="about.html#story">Our story</a></li>
+          <li><a class="site-footer__link" href="about.html#values">Our values</a></li>
+          <li><a class="site-footer__link" href="account.html">My account</a></li>
+          <li><a class="site-footer__link" href="login.html">Log in</a></li>
+          <li><a class="site-footer__link" href="register.html">Create account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p class="site-footer__copyright">&copy; 2026 E-Cart. All rights reserved. Frontend prototype &mdash; no real orders or payments are processed.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

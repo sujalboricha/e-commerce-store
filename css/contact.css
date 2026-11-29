@@ -1,0 +1,81 @@
+/* =========================================================
+   css/contact.css  —  pages/contact.html only
+   ========================================================= */
+
+.contact-layout {
+    display: grid;
+    gap: var(--space-5);
+    padding-bottom: var(--space-4);
+}
+
+.contact-form .button {
+    margin-top: var(--space-5);
+}
+
+.contact-side {
+    display: grid;
+    gap: var(--space-4);
+    align-content: start;
+}
+
+.contact-info {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.contact-info__item {
+    display: flex;
+    gap: var(--space-3);
+}
+
+.contact-info__icon {
+    margin-top: 2px;
+    color: var(--color-primary);
+}
+
+.contact-info__title {
+    font-size: var(--text-sm);
+    font-weight: 600;
+}
+
+.contact-info__value {
+    font-weight: 500;
+}
+
+.contact-info__link {
+    color: var(--color-primary);
+}
+
+.contact-info__text {
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+}
+
+.contact-faq__text {
+    margin-bottom: var(--space-3);
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+}
+
+.contact-faq__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+    border-top: 1px solid var(--color-border);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contact-faq__link:hover {
+    color: var(--color-primary);
+}
+
+@media (min-width: 62em) {
+    .contact-layout {
+        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+        gap: var(--space-6);
+        align-items: start;
+    }
+}

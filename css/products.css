@@ -1,0 +1,59 @@
+/* =========================================================
+   css/products.css  —  pages/products.html only
+   Category shortcut row and the "need help" strip.
+   The filter sidebar, toolbar and pagination are shared with the
+   search page, so they live in components.css.
+   ========================================================= */
+
+.category-links {
+    display: flex;
+    gap: var(--space-2);
+    padding-bottom: var(--space-2);
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+.category-links__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 0 var(--space-4);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: border-color var(--transition);
+}
+
+.category-links__link:hover {
+    border-color: var(--color-primary);
+}
+
+.category-links__link--current {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+
+.catalog-help__inner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+
+
+
+/* Preview the no-results state without JavaScript: open products.html#products-empty */
+.listing__results:has(#products-empty:target) .product-grid,
+.listing__results:has(#products-empty:target) .pagination {
+    display: none;
+}

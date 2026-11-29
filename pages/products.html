@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the full E-Cart catalogue of electronics, fashion, shoes, bags, home and accessories.">
+  <title>All products | E-Cart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/products.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    <p class="announcement-bar__text">Free delivery on orders above &#8377;999 &middot; <a class="announcement-bar__link" href="faq.html#returns">7-day easy returns</a></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="../index.html">
+        <img class="site-header__logo-image" src="../images/logo.png" alt="E-Cart home" width="150" height="55">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="../index.html">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="products.html" aria-current="page">Shop</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="categories.html">Categories</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-search" role="search" action="search.html" method="get">
+        <label class="visually-hidden" for="site-search-input">Search products</label>
+        <input class="site-search__input" id="site-search-input" type="search" name="q" placeholder="Search products" autocomplete="off">
+        <button class="site-search__button" type="submit" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      </form>
+
+      <div class="site-header__actions">
+        <a class="header-action" href="account.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="visually-hidden">My account</span></a>
+        <a class="header-action" href="wishlist.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span class="visually-hidden">Wishlist, 4 items</span><span class="header-action__count" id="header-wishlist-count" aria-hidden="true">4</span></a>
+        <a class="header-action" href="cart.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="visually-hidden">Cart, 4 items</span><span class="header-action__count" id="header-cart-count" aria-hidden="true">4</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container page-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../index.html">Home</a></li>
+          <li class="breadcrumb__item" aria-current="page">Products</li>
+        </ol>
+      </nav>
+        <h1 class="page-header__title">All products</h1>
+        <p class="page-header__lead">Browse everything in the E-Cart catalogue, from audio gear to home essentials.</p>
+    </div>
+
+    <section class="container" aria-label="Category shortcuts">
+      <ul class="category-links">
+          <li><a class="category-links__link category-links__link--current" href="products.html" aria-current="page">All</a></li>
+          <li><a class="category-links__link" href="products.html?category=electronics">Electronics</a></li>
+          <li><a class="category-links__link" href="products.html?category=fashion">Fashion</a></li>
+          <li><a class="category-links__link" href="products.html?category=shoes">Shoes</a></li>
+          <li><a class="category-links__link" href="products.html?category=bags">Bags</a></li>
+          <li><a class="category-links__link" href="products.html?category=home-living">Home & Living</a></li>
+          <li><a class="category-links__link" href="products.html?category=accessories">Accessories</a></li>
+      </ul>
+    </section>
+
+    <section class="section--tight" aria-labelledby="results-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="results-title">Product results</h2>
+        <div class="listing">
+          <input class="listing__toggle" id="filter-toggle" name="filter_panel" type="checkbox">
+          <aside class="listing__sidebar" aria-label="Product filters">
+      <form class="filter-panel" id="filter-form" action="products.html" method="get">
+        <fieldset class="filter-panel__group">
+          <legend class="filter-panel__title">Category</legend>
+          <div class="filter-panel__options">
+          <label class="choice"><input class="choice__input" type="checkbox" name="category" value="electronics"> Electronics (3)</label>
+          <label class="choice"><input class="choice__input" type="checkbox" name="category" value="fashion"> Fashion (2)</label>
+          <label class="choice"><input class="choice__input" type="checkbox" name="category" value="shoes"> Shoes (2)</label>
+          <label class="choice"><input class="choice__input" type="checkbox" name="category" value="bags"> Bags (2)</label>
+          <label class="choice"><input class="choice__input" type="checkbox" name="category" value="home-living"> Home & Living (2)</label>
+          <label class="choice"><input class="choice__input" type="checkbox" name="category" value="accessories"> Accessories (1)</label>
+          </div>
+        </fieldset>
+        <fieldset class="filter-panel__group">
+          <legend class="filter-panel__title">Price</legend>
+          <div class="filter-panel__options">
+          <label class="choice"><input class="choice__input" type="radio" name="price" value="under-1500"> Under &#8377;1,500</label>
+          <label class="choice"><input class="choice__input" type="radio" name="price" value="1500-3000"> &#8377;1,500 &ndash; &#8377;3,000</label>
+          <label class="choice"><input class="choice__input" type="radio" name="price" value="3000-5000"> &#8377;3,000 &ndash; &#8377;5,000</label>
+          <label class="choice"><input class="choice__input" type="radio" name="price" value="over-5000"> Over &#8377;5,000</label>
+          </div>
+        </fieldset>
+        <fieldset class="filter-panel__group">
+          <legend class="filter-panel__title">Customer rating</legend>
+          <div class="filter-panel__options">
+          <label class="choice"><input class="choice__input" type="radio" name="rating" value="4"> 4 stars &amp; up</label>
+          <label class="choice"><input class="choice__input" type="radio" name="rating" value="3"> 3 stars &amp; up</label>
+          </div>
+        </fieldset>
+        <fieldset class="filter-panel__group">
+          <legend class="filter-panel__title">Availability</legend>
+          <div class="filter-panel__options">
+          <label class="choice"><input class="choice__input" type="checkbox" name="availability" value="in-stock"> In stock only</label>
+          </div>
+        </fieldset>
+        <div class="filter-panel__actions">
+          <button class="button button--primary" type="submit">Apply filters</button>
+          <button class="button button--outline" type="reset">Clear all</button>
+        </div>
+      </form>
+          </aside>
+
+          <div class="listing__results">
+            <div class="listing-toolbar">
+              <div class="listing-toolbar__controls">
+                <label class="listing__toggle-label" for="filter-toggle"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></svg>Filters</label>
+            <div class="listing-toolbar__sort">
+              <label for="sort-select">Sort by</label>
+              <select class="field__input" id="sort-select" name="sort" form="filter-form">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="rating">Customer rating</option>
+              </select>
+            </div>
+              </div>
+            </div>
+
+      <div class="product-grid product-grid--three" id="product-grid"></div>
+
+      <section class="empty-state" id="products-empty" aria-labelledby="products-empty-title" hidden>
+        <div class="empty-state__icon"><svg class="icon icon--large" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h2 class="empty-state__title" id="products-empty-title">No products match your filters</h2>
+        <p class="empty-state__text">Try removing a filter or choosing a different category.</p>
+        <div class="empty-state__actions">
+          <a class="button button--primary" href="products.html">Clear filters</a>
+          <a class="button button--outline" href="categories.html">Browse categories</a>
+        </div>
+      </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="../index.html">E-Cart</a>
+        <p class="site-footer__tagline">Considered everyday essentials in electronics, fashion, bags and home. Delivered across India.</p>
+        <ul class="social-links">
+          <li><a class="social-links__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on X (Twitter) (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a></li>
+          <li><a class="social-links__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="E-Cart on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="products.html">All products</a></li>
+          <li><a class="site-footer__link" href="categories.html">Categories</a></li>
+          <li><a class="site-footer__link" href="search.html">Search</a></li>
+          <li><a class="site-footer__link" href="wishlist.html">Wishlist</a></li>
+          <li><a class="site-footer__link" href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">Customer service</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="contact.html">Contact us</a></li>
+          <li><a class="site-footer__link" href="faq.html#shipping">Shipping &amp; delivery</a></li>
+          <li><a class="site-footer__link" href="faq.html#returns">Returns &amp; refunds</a></li>
+          <li><a class="site-footer__link" href="faq.html#payments">Payments</a></li>
+          <li><a class="site-footer__link" href="orders.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__heading">About</h2>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__link" href="about.html#story">Our story</a></li>
+          <li><a class="site-footer__link" href="about.html#values">Our values</a></li>
+          <li><a class="site-footer__link" href="account.html">My account</a></li>
+          <li><a class="site-footer__link" href="login.html">Log in</a></li>
+          <li><a class="site-footer__link" href="register.html">Create account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p class="site-footer__copyright">&copy; 2026 E-Cart. All rights reserved. Frontend prototype &mdash; no real orders or payments are processed.</p>
+      </div>
+    </div>
+  </footer>
+<script type="module" src="../js/utils.js"></script>
+<script type="module" src="../js/data/products.js"></script>
+<script type="module" src="../js/product-render.js"></script>
+</body>
+
+</html>

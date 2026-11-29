@@ -1,0 +1,108 @@
+/* =========================================================
+   css/auth.css  —  pages/login.html and pages/register.html
+   Form panel plus a supporting side panel.
+   ========================================================= */
+
+.auth {
+    display: grid;
+    gap: var(--space-6);
+    max-width: 980px;
+    padding-block: var(--space-5) var(--space-7);
+}
+
+.auth__panel {
+    padding: var(--space-5);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.auth__title {
+    margin-bottom: var(--space-2);
+}
+
+.auth__lead {
+    margin-bottom: var(--space-4);
+    color: var(--color-muted);
+}
+
+.auth-form {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.auth-form__row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+}
+
+.auth-form__link,
+.auth__switch a {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.auth-form__link {
+    font-size: var(--text-sm);
+}
+
+.auth__switch {
+    margin-top: var(--space-5);
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+}
+
+.auth__aside-title {
+    margin-bottom: var(--space-4);
+    font-size: var(--text-xl);
+}
+
+.auth__benefits {
+    display: grid;
+    gap: var(--space-3);
+}
+
+.auth__benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+    font-size: var(--text-sm);
+}
+
+.auth__benefit .icon {
+    margin-top: 2px;
+    color: var(--color-success);
+}
+
+.auth__aside-image {
+    display: none;
+    width: 100%;
+    margin-top: var(--space-5);
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+}
+
+@media (min-width: 48em) {
+    .auth {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        align-items: start;
+        gap: var(--space-7);
+        padding-block: var(--space-6) var(--space-8);
+    }
+
+    .auth__panel {
+        padding: var(--space-6);
+    }
+
+    .auth__aside {
+        padding-top: var(--space-4);
+    }
+
+    .auth__aside-image {
+        display: block;
+    }
+}
